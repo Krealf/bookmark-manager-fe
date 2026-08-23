@@ -25,7 +25,7 @@ Redux Toolkit.
 ## Связанные репозитории и демо
 
 - **Backend API:** [Ссылка на backend репозиторий](https://github.com/Krealf/bookmark-manager-be)
-- **Live Demo:** []()
+- **Live Demo:** [Ссылка на Live Demo](https://bookmark-manager-fe.vercel.app/)
 
 ---
 
