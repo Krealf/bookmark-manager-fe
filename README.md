@@ -1,12 +1,14 @@
-# Bookmark manager - Frontend Client
+# Bookmark Manager — Frontend
+
+**[Открыть демо на bookmarks.krealf.com](https://bookmarks.krealf.com/)**
 
 Клиентская часть приложения для организации, категоризации и быстрого поиска закладок. Построена на React, TypeScript и
 Redux Toolkit.
 
-[![React](https://img.shields.io/badge/React-18.x-blue?logo=react)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue?logo=typescript)](https://www.typescriptlang.org/)
+[![React](https://img.shields.io/badge/React-19.x-blue?logo=react)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-6.x-blue?logo=typescript)](https://www.typescriptlang.org/)
 [![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-2.x-purple?logo=redux)](https://redux-toolkit.js.org/)
-[![Vite](https://img.shields.io/badge/Vite-5.x-yellow?logo=vite)](https://vitejs.dev/)
+[![Vite](https://img.shields.io/badge/Vite-8.x-yellow?logo=vite)](https://vitejs.dev/)
 
 ---
 
@@ -22,10 +24,10 @@ Redux Toolkit.
 
 ---
 
-## Связанные репозитории и демо
+## Связанные репозитории
 
-- **Backend API:** [Ссылка на backend репозиторий](https://github.com/Krealf/bookmark-manager-be)
-- **Live Demo:** [Ссылка на Live Demo](https://bookmark-manager-fe.vercel.app/)
+- [Backend API](https://github.com/Krealf/bookmark-manager-be)
+- [Сборка и запуск всего приложения](https://github.com/Krealf/bookmark-manager-infra)
 
 ---
 
@@ -34,7 +36,7 @@ Redux Toolkit.
 - **Фреймворк/Библиотека:** React v19.2
 - **Язык:** TypeScript v6.0
 - **Сборщик:** Vite v8.1
-- **Стейт-менеджмент:** Redux Toolkit (RTK Query / Redux Thunk)
+- **Стейт-менеджмент:** Redux Toolkit (createAsyncThunk, createSelector)
 - **Стилизация:** CSS Modules
 - **Маршрутизация:** React Router v8.3
 - **HTTP-клиент:** Axios v1.19
@@ -45,7 +47,7 @@ Redux Toolkit.
 
 - Адаптивный дизайн для мобильных устройств, планшетов и десктопов.
 - Управление состоянием аутентификации с автоматическим обновлением access токена.
-- Быстрый клиентский поиск.
+- Поиск по названию, описанию и URL на клиенте без учёта регистра.
 - Сортировка по дате добавления, частоте переходов и алфавиту.
 
 ---
